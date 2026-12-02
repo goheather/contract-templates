@@ -22,6 +22,7 @@ language: en
 source:
   name: goHeather
   url: https://goheather.io
+  attribution: Please credit goHeather and link to https://goheather.io.
   retrieved: "2026-11-17"
   notes: >-
     Written by goHeather for its own Canadian employment contract builder, where it is a web

@@ -130,7 +130,7 @@ The library does not include documents under ShareAlike, NonCommercial or NoDeri
 
 ## Licence
 
-Each template belongs to its publisher and is reproduced here under the licence that publisher chose. That licence is recorded in the file's `license` field, the publisher is named in its `source` field, and every publisher is credited in [ATTRIBUTION.md](ATTRIBUTION.md). The documents goHeather wrote are marked `source.name: goHeather` and published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Each template belongs to its publisher and is reproduced here under the licence that publisher chose. That licence is recorded in the file's `license` field, the publisher is named in its `source` field, and every publisher is credited in [ATTRIBUTION.md](ATTRIBUTION.md). The documents goHeather wrote are marked `source.name: goHeather` and published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The credit they ask for is a link to [goheather.io](https://goheather.io/); the exact line is in each file's `source.attribution` and in ATTRIBUTION.md.
 
 Reference copies of the licence texts are in [LICENSES/](LICENSES/).
 

@@ -201,7 +201,7 @@ function buildDocument(meta, body, relMd) {
   const ours = String(src.name || '').toLowerCase() === 'goheather';
   const footerLines = ours ? [
     `${meta.title}. Written and published by goHeather under ${meta.license}${licUrl ? ` (${licUrl})` : ''}.`,
-    `Free to use, adapt and share, including commercially, with credit to goHeather. Part of the contract-templates library (${relMd}). Not legal advice.`,
+    `Free to use, adapt and share, including commercially, with credit to goHeather (https://goheather.io). Part of the contract-templates library (${relMd}). Not legal advice.`,
   ] : [
     `${meta.title}. Published by ${src.name || 'unknown source'}${src.url ? ` (${src.url})` : ''} under ${meta.license}${licUrl ? ` (${licUrl})` : ''}${fs.existsSync(path.join(ROOT, 'LICENSES', `${meta.license}.txt`)) ? `; full text in LICENSES/${meta.license}.txt` : ''}. Text as published; converted to Word by goHeather without changes.${src.attribution ? ` ${src.attribution}` : ''}`,
     `From goHeather's contract-templates library (${relMd}); every publisher is credited in ATTRIBUTION.md. Not legal advice.`,

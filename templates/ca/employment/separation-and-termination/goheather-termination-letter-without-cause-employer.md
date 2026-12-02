@@ -18,6 +18,7 @@ language: en
 source:
   name: goHeather
   url: https://goheather.io
+  attribution: Please credit goHeather and link to https://goheather.io.
   file: templates/ca/employment/separation-and-termination/goheather-termination-letter-without-cause-employer.docx
   retrieved: "2026-11-15"
   notes: >-
